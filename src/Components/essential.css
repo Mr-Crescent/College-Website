@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.left-div {
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+.left-div > .main > h1{
+    font-weight: 900;
+    color:rgb(50, 46, 41);
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.left-div > .main > p{
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 1.3rem;
+    margin-top: 1.5em;
+    color: rgb(87, 82, 82);
+    margin-bottom: 1.2em;
+}
+
+.one, .two, .three {
+    font-family: sans-serif;
+    border: 1px solid gray;
+    margin-bottom: 2em;
+}
+
+.one:hover, .two:hover, .three:hover {
+    border-color: var(--TC);
+    background-color: rgba(0, 183, 137, 0.066);
+}
+
+.one:hover > button , .two:hover > button , .three:hover > button {
+    background-color: rgb(0, 183, 137);
+    border-color: var(--TC);
+    color: white;
+}
+
+.one >.inside > h2, .two > .inside> h2, .three >.inside > h2{
+    color: var(--TC);
+    padding-top: 1.6em;
+    padding-bottom: 1.4em;
+    padding-left: 1.5em;
+}
+
+.one >.inside > p, .two >.inside > p, .three >.inside > p {
+    color: rgb(87, 82, 82);
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+    padding-left: 2em;
+    padding-right: 1em;
+}
+
+.one > button, .two > button, .three > button {
+    border-radius: 50%;
+    background-color: transparent;
+    padding: 0.8em;
+    border-color: var(--TC);
+    font-size: 1.4rem;
+    margin-left: 1.6em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.right-div > .img{
+    height: auto;
+    width: 100%;
+    margin-bottom: 4em;
+}
+
+@media (min-width: 1025px) {
+    .essential-div {
+        display: flex;
+        padding-left: 2em;
+    }
+
+    .one >.inside > p, .two >.inside > p, .three >.inside > p {
+        letter-spacing: normal;
+        padding: 1;
+    }
+
+    .left-div {
+        max-width: 600px;
+    }
+
+    .one >.inside > h2, .two >.inside > h2, .three >.inside > h2{
+        padding-top: 0.6em;
+        padding-bottom: 0.4em;
+        padding-left: 1.5em;
+    }
+
+    .one, .two, .three {
+        display: flex;
+    }
+
+    .one > button, .two > button, .three > button {
+        margin-right: 1em;
+    }
+
+    .right-div > .img {
+        max-width: 950px;
+    }
+}

@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.footerMain-div {
+    background-color: rgb(50, 64, 77);
+    padding-left: 3.4em;
+}
+
+.footer-one {
+    padding-top: 4em;
+    padding-bottom: 4em;
+}
+
+.footer-one > h3 {
+    color: var(--TC);
+    font-size: 2.4rem;
+    font-weight: 540;
+    color: white;
+}
+
+.footer-one > h4 {
+    font-family: sans-serif;
+    color: gray;
+    letter-spacing: 0.2em;
+    font-weight: 500;
+}
+
+.footer-two > h2, .footer-three > h2, .footer-four > h2, .footer-five > h2 {
+    font-weight: 900;
+    color: white;
+    font-family: sans-serif;
+}
+
+.footer-two > ul, .footer-three > ul, .footer-four > ul {
+    list-style-type: none;
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    margin-top: 1.5em;
+    color: rgb(193, 171, 171);
+    margin-bottom: 1.2em;
+    margin-top: 1em;
+    line-height: 1.8em;
+}
+
+.footer-two > ul > li > a, .footer-three > ul > li > a, .footer-four > ul > li > a {
+    color: rgb(193, 171, 171);
+    text-decoration: none;
+}
+
+.footer-two > ul >li > a:hover, .footer-three > ul >li > a:hover, .footer-four > ul > li > a:hover {
+    text-decoration: underline;
+    color: var(--TC);
+}
+
+.footer-five > p {
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    color: var(--TC);
+    margin-bottom: 1.2em;
+    line-height: 1.8em;
+}
+
+.footer-five > form {
+    display: flex;
+}
+
+.send-btn {
+    background-color: var(--TC);
+    color: white;
+    font-size: 3rem;
+}
+
+form > input {
+    width: 22em;
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    padding-left: 0.5em;
+    border: none;
+}
+
+.socials {
+    color: white;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: left;
+    margin-top: 1em;
+}
+
+.fb, .yt, .ig, .ld {
+    transition: 500ms ease-in-out;
+}
+
+.socials > .fb, .ig, .ld {
+    margin-right: 1em;
+}
+
+.fb:hover, .ig:hover, .ld:hover, .yt:hover {
+    color: var(--TC);
+    cursor: pointer;
+    transform: rotateY(180deg);
+    transition: 500ms;
+}
+
+.hr {
+    margin-top: 2em;
+    margin-bottom: 1em;
+    background-color: gray;
+    border: none;
+    height: 2px;
+}
+
+.footer-six > h4{
+    font-family: sans-serif;
+    font-size: 1rem;
+    color: yellow;
+    padding-bottom: 1.2em;
+    text-align: center;
+    font-weight: lighter;
+}
+
+span {
+    color: red;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .footerMain {
+        display: grid;
+        grid-template-columns: repeat(3, 2fr); 
+        gap: 2.8em;
+    }
+
+    .footer-two, .footer-three {
+        margin-top: 4em;
+    }
+}
+
+
+@media (min-width: 1025px) {
+    .footerMain {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .footer-five {
+        display: grid;
+        place-items: center; /* centers both vertically & horizontally */
+    }
+
+    .footer-two, .footer-three, .footer-four {
+        margin-top: 4em;
+    }
+}
